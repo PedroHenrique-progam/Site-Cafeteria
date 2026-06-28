@@ -239,3 +239,173 @@ section {
 .footer .share img:hover{
     background-color: var(--main-color);
 }
+
+/* ===========================RESPONSIVIDADE CELULAR
+=========================== */
+
+@media (max-width: 768px){
+
+    html{
+        font-size: 8px;
+    }
+
+    section{
+        padding: 2rem 1.5rem;
+    }
+
+
+    /* HEADER */
+
+    .header section{
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .logo img{
+        width: 130px;
+    }
+
+
+    .navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .navbar a{
+        font-size: 1.7rem;
+        margin: 0;
+    }
+
+
+    .icons{
+        display: none;
+    }
+
+
+    /* HOME */
+
+    .home-cantainer section{
+        min-height: 80vh;
+        justify-content: center;
+        text-align: center;
+    }
+
+
+    .content h3{
+        font-size: 4rem;
+    }
+
+
+    .content p{
+        font-size: 1.8rem;
+    }
+
+
+    .btn{
+        font-size: 1.6rem;
+        padding: 1rem 2rem;
+    }
+
+
+
+    /* SOBRE */
+
+    .about .row{
+        flex-direction: column;
+    }
+
+
+    .container-image img{
+        width: 100%;
+    }
+
+
+    .about .row .content{
+        text-align: center;
+    }
+
+
+
+    /* MENU */
+
+    .box-container{
+        grid-template-columns: 1fr;
+    }
+
+
+    .menu .box-container .box{
+        padding: 3rem 2rem;
+    }
+
+
+
+    /* AVALIAÇÕES */
+
+    .review .box-container{
+        grid-template-columns: 1fr;
+    }
+
+
+    /* MAPA */
+
+    .address iframe{
+        width: 100%;
+        height: 350px;
+    }
+
+}
+
+
+
+
+/* ===========================TABLET
+=========================== */
+
+@media (min-width:769px) and (max-width:1100px){
+
+    html{
+        font-size: 9px;
+    }
+
+
+    .box-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+
+    .navbar a{
+        font-size: 1.5rem;
+    }
+
+}
+
+
+
+/* =========================== CELULAR PEQUENO
+=========================== */
+
+@media(max-width:450px){
+
+    .content h3{
+        font-size: 3.2rem;
+    }
+
+
+    .title{
+        font-size: 3.5rem;
+    }
+
+
+    .navbar{
+        flex-direction: column;
+        align-items:center;
+    }
+
+
+    .home-cantainer{
+        background-position:center;
+    }
+
+}
